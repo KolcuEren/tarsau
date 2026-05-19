@@ -1,0 +1,37 @@
+# Derleme çıktıları
+*.o
+*.a
+*.so
+tarsau
+
+# Test çıktıları
+test/output/
+test/*.sau
+test/cikti/
+*.sau
+
+# Editör
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Geçici
+*.log
+core
+core.*
+
+# Rapor geçici dosyaları (PDF'i tut)
+rapor.aux
+rapor.toc
+rapor.out
+*.tex.bak
+
+# Claude / AI araçlarına ait dosyalar
+CLAUDE.md
+ILK_PROMPT.md
+tarsau_yol_haritasi.md
+.claude/
+/test.sh
