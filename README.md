@@ -10,15 +10,14 @@ Linux/Unix üzerinde C dili ile yazılmış, `tar`/`zip` benzeri ancak **sıkı�
 
 | Ad Soyad | Öğrenci No |
 |----------|-----------|
-| [Adınız] | [Numara] |
-| [Partner — varsa] | [Numara] |
+| Eren Kolcu | G231210018 |
 
 ---
 
 ## 🔧 Kurulum
 
 ```bash
-git clone https://github.com/<kullanici>/tarsau.git
+git clone https://github.com/KolcuEren/tarsau.git
 cd tarsau
 make
 ```
